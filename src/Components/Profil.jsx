@@ -71,7 +71,7 @@ export default function Profil() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.2 }}
         >
-          BTS SIO – Option SISR | Administrateur système
+          BTS SIO – Option SISR | Technicien Informatique Polyvalent
         </motion.h2>
 
         <motion.p

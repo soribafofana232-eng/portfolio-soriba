@@ -71,7 +71,7 @@ export default function Navbar() {
               />
               <h2 className="text-2xl font-bold mt-4">Soriba FOFANA</h2>
               <p className="text-sm text-indigo-200 mt-1 font-light">
-                Administrateur Réseau
+                Technicien Informatique Polyvalent
               </p>
 
               <SocialBubblesSidebar />
@@ -107,7 +107,7 @@ export default function Navbar() {
           />
           <h2 className="text-2xl font-bold mt-4">Soriba FOFANA</h2>
           <p className="text-sm text-indigo-200 mt-1 font-light">
-            Administrateur Réseau
+            Technicien Informatique Polyvalent
           </p>
 
           <SocialBubblesSidebar />
