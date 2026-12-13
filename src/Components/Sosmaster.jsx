@@ -73,7 +73,17 @@ export default function Sosmaster() {
                 rel="noopener noreferrer"
                 className="text-blue-600 underline"
               >
-                https://sosmaster.com/
+                https://sosmaster.com/ 
+              </a>
+              </li>
+              <li>
+                <a 
+                href="https://sosmaster.pro/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-600 underline"
+              >
+                https://sosmaster.pro/
               </a>
             </li>
           </ul>
@@ -196,8 +206,9 @@ export default function Sosmaster() {
             </ul> 
             <h3 className="text-3xl font-semibold text-blue-800 mb-2">Technologies utilisées</h3>
             <ul className="list-disc list-inside space-y-1">
-              <li></li>
-              <li></li>
+              <li><strong>3uTools</strong></li>
+              <li><strong>ITunes</strong></li>
+              <li><strong>R-Studio</strong></li>
             </ul>
           </div>
         </section>
